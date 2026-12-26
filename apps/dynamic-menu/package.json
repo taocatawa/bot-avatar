@@ -1,0 +1,20 @@
+{
+  "name": "bot-avatar-dynamic-menu",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Standalone React demo of a radial quick menu for bot-avatar.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5174",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@bot-avatar/core": "workspace:*",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "vite": "7.3.8"
+  }
+}

@@ -80,6 +80,7 @@ const zh = {
     tagline: '会看着你的 2.5D bot 头像',
     docs: '文档',
     project: '项目',
+    dynamicMenu: '动态 Bot 菜单',
     built: '用 Vue 和 Vite 搭建',
   },
   docs: {

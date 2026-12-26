@@ -81,13 +81,15 @@ export default () => <BotAvatar pack={mika} track="page" style={{ width: 200 }} 
 pnpm install
 pnpm dev              # playground 网站 http://127.0.0.1:5173
 pnpm build            # 构建 playground 到 apps/playground/dist
+pnpm dev:dynamic-menu # 独立 React 示例 http://127.0.0.1:5174
+pnpm build:dynamic-menu # 构建示例到 apps/dynamic-menu/dist
 pnpm dev:gallery      # 社区画廊（Cloudflare Workers + D1）http://127.0.0.1:8787
 pnpm build:gallery    # 构建社区前端到 apps/gallery/dist
 pnpm test:gallery     # 运行社区 Worker、D1、SPA 与前端测试
 pnpm typecheck        # 检查 @bot-avatar/ui、playground 和 gallery
 ```
 
-本 monorepo 包含可发布核心包（`packages/core`、`packages/vue`、`packages/react`、`packages/maker`）、内部共享 UI 包（`packages/ui`）、Playground（`apps/playground`）以及社区画廊应用（`apps/gallery`，正式站点为 [gallery.bot-avatar.com](https://gallery.bot-avatar.com)，详见 [apps/gallery/README.md](apps/gallery/README.md)）。Playground 连接的社区地址默认指向 `https://gallery.bot-avatar.com`，构建时可通过 `VITE_GALLERY_ORIGIN` 覆盖（`VITE_GALLERY_ORIGIN=https://gallery.bot-avatar.com pnpm build`）。
+本 monorepo 包含可发布核心包（`packages/core`、`packages/vue`、`packages/react`、`packages/maker`）、内部共享 UI 包（`packages/ui`）、Playground（`apps/playground`）、社区画廊应用（`apps/gallery`，正式站点为 [gallery.bot-avatar.com](https://gallery.bot-avatar.com)，详见 [apps/gallery/README.md](apps/gallery/README.md)），以及独立的 React 扇形菜单示例（[apps/dynamic-menu](apps/dynamic-menu/README.md)）。Playground 连接的社区地址默认指向 `https://gallery.bot-avatar.com`，构建时可通过 `VITE_GALLERY_ORIGIN` 覆盖（`VITE_GALLERY_ORIGIN=https://gallery.bot-avatar.com pnpm build`）。
 
 ## 开源协议
 

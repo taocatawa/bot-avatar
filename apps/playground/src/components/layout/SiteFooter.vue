@@ -26,6 +26,7 @@ const title = (page: string) => docMeta(lang.value, page)?.title ?? page;
         <h3>{{ t('footer.project') }}</h3>
         <RouterLink to="/maker">{{ t('nav.maker') }}</RouterLink>
         <RouterLink v-for="p in moreLinks" :key="p" :to="`/docs/${p}`">{{ title(p) }}</RouterLink>
+        <a href="https://github.com/taocatawa/bot-avatar/tree/dynamic-bot-menu" target="_blank" rel="noopener noreferrer">{{ t('footer.dynamicMenu') }}</a>
       </nav>
     </div>
   </footer>

@@ -81,6 +81,7 @@ const en: Messages = {
     tagline: 'A 2.5D bot avatar that looks back at you',
     docs: 'Docs',
     project: 'Project',
+    dynamicMenu: 'Dynamic Bot Menu',
     built: 'Built with Vue and Vite',
   },
   docs: {

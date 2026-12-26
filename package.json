@@ -14,9 +14,11 @@
   },
   "scripts": {
     "dev": "pnpm --filter playground dev",
+    "dev:dynamic-menu": "pnpm --filter bot-avatar-dynamic-menu dev",
     "dev:gallery": "pnpm --filter bot-avatar-gallery dev",
     "dev:gallery:web": "pnpm --filter bot-avatar-gallery dev:web",
     "build": "pnpm --filter playground build",
+    "build:dynamic-menu": "pnpm --filter bot-avatar-dynamic-menu build",
     "build:gallery": "pnpm --filter bot-avatar-gallery build",
     "test:gallery": "pnpm --filter bot-avatar-gallery test",
     "typecheck": "pnpm --filter @bot-avatar/ui typecheck && pnpm --filter playground typecheck && pnpm --filter bot-avatar-gallery typecheck"

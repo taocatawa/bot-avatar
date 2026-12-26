@@ -81,13 +81,15 @@ To share an avatar, *Publish to the gallery* hands its pack to the [community ga
 pnpm install
 pnpm dev              # playground at http://127.0.0.1:5173
 pnpm build            # static playground site in apps/playground/dist
+pnpm dev:dynamic-menu # standalone React demo at http://127.0.0.1:5174
+pnpm build:dynamic-menu # build the demo in apps/dynamic-menu/dist
 pnpm dev:gallery      # community gallery (Cloudflare Workers + D1) at http://127.0.0.1:8787
 pnpm build:gallery    # gallery frontend in apps/gallery/dist
 pnpm test:gallery     # gallery Worker, D1, SPA, and web tests
 pnpm typecheck        # @bot-avatar/ui, playground, and gallery
 ```
 
-This monorepo includes the publishable packages (`packages/core`, `packages/vue`, `packages/react`, `packages/maker`), the private shared UI package (`packages/ui`), the Playground (`apps/playground`), and the community Gallery (`apps/gallery`, live at [gallery.bot-avatar.com](https://gallery.bot-avatar.com); see [apps/gallery/README.md](apps/gallery/README.md)). The Playground's gallery origin defaults to `https://gallery.bot-avatar.com` and can be overridden with `VITE_GALLERY_ORIGIN` at build time (`VITE_GALLERY_ORIGIN=https://gallery.bot-avatar.com pnpm build`).
+This monorepo includes the publishable packages (`packages/core`, `packages/vue`, `packages/react`, `packages/maker`), the private shared UI package (`packages/ui`), the Playground (`apps/playground`), the community Gallery (`apps/gallery`, live at [gallery.bot-avatar.com](https://gallery.bot-avatar.com); see [apps/gallery/README.md](apps/gallery/README.md)), and an independent React radial-menu demo ([apps/dynamic-menu](apps/dynamic-menu/README.md)). The Playground's gallery origin defaults to `https://gallery.bot-avatar.com` and can be overridden with `VITE_GALLERY_ORIGIN` at build time (`VITE_GALLERY_ORIGIN=https://gallery.bot-avatar.com pnpm build`).
 
 ## License
 
